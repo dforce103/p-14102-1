@@ -1,5 +1,8 @@
-
 spring:
+  mvc:
+    hiddenmethod:
+      filter:
+        enabled: true  # 이렇게 돼 있으면 안 됨
   application:
     name: back
   profiles:
@@ -7,6 +10,9 @@ spring:
   output:
     ansi:
       enabled: always
+  thymeleaf:
+    cache: false
+    prefix: file:src/main/resources/templates/
   datasource:
     hikari:
       auto-commit: false
